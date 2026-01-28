@@ -1,0 +1,44 @@
+[
+  {
+    "title": "The Future of JavaScript Frameworks",
+    "speakers": ["Jane Doe"],
+    "category": ["JavaScript", "Web Development"],
+    "duration": 60,
+    "description": "A deep dive into the trends shaping the future of front-end development and a look at the most promising new frameworks."
+  },
+  {
+    "title": "Scalable Backend Architectures with Node.js",
+    "speakers": ["John Smith"],
+    "category": ["Node.js", "Backend", "Architecture"],
+    "duration": 60,
+    "description": "Learn how to design and build backend systems that can handle millions of users without breaking a sweat."
+  },
+  {
+    "title": "Mastering CSS Grid and Flexbox",
+    "speakers": ["Alex Johnson", "Emily White"],
+    "category": ["CSS", "Web Development"],
+    "duration": 60,
+    "description": "This talk will cover advanced techniques for creating complex and responsive layouts with modern CSS."
+  },
+  {
+    "title": "Introduction to Machine Learning with Python",
+    "speakers": ["Michael Brown"],
+    "category": ["Python", "Machine Learning"],
+    "duration": 60,
+    "description": "A beginner-friendly introduction to the world of machine learning using Python and popular libraries like Scikit-learn."
+  },
+  {
+    "title": "Building Real-time Applications with WebSockets",
+    "speakers": ["Chris Davis"],
+    "category": ["WebSockets", "Node.js", "Web Development"],
+    "duration": 60,
+    "description": "Explore the power of WebSockets for building interactive, real-time features like live chat and notifications."
+  },
+  {
+    "title": "DevOps for Developers: A Practical Guide",
+    "speakers": ["Jessica Wilson"],
+    "category": ["DevOps", "CI/CD"],
+    "duration": 60,
+    "description": "Learn the essentials of DevOps, including continuous integration, continuous delivery, and how to automate your development workflow."
+  }
+]
